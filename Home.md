@@ -1,4 +1,4 @@
-# Welcome to the CWRU Robotics wiki!
+#Welcome to the CWRU Robotics wiki!
 
 Welcome to our lab's wiki.  Here, you can find a variety of useful guides, tutorials, and other resources pertaining to our lab's robots, development using ROS, and general robot theory.
 
