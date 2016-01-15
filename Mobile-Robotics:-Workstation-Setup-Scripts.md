@@ -1,4 +1,4 @@
-## EECS 376/476: Workstation Setup Scripts
+## Mobile Robotics: Workstation Setup Scripts
 
 ### Getting the scripts and making them executable
 To run these scripts, clone cwru_scripts anywhere on your computer by typing the following in any directory:
