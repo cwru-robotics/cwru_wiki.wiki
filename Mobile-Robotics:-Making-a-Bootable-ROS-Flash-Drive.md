@@ -6,6 +6,8 @@ To get the ISO file from the lab computer to your own, you will need to use the 
 
 From any UNIX-like terminal, you may type the following command to begin downloading the ~64 GB ISO:
 
+**WARNING: Don't try this off campus!  It will be awful.  A wired connection is recommended**
+
 `scp user@atlas4:/home/luc/Public/376-drive-64gb.iso .`
 
 **If you don't have a 64GB USB 3.0 flash drive to use, [get one](http://www.amazon.com/PNY-Turbo-64GB-Flash-Drive/dp/B00FDUHDAC/ref=sr_1_5?ie=UTF8&qid=1453770535&sr=8-5&keywords=64GB+USB+3.0).  If you can't get one, let the TA know.**
