@@ -8,6 +8,8 @@ From any UNIX-like terminal, you may type the following command to begin downloa
 
 `scp user@atlas4:/home/luc/Public/376-drive-64gb.iso .`
 
+**If you don't have a 64GB USB 3.0 flash drive to use, [get one](http://www.amazon.com/PNY-Turbo-64GB-Flash-Drive/dp/B00FDUHDAC/ref=sr_1_5?ie=UTF8&qid=1453770535&sr=8-5&keywords=64GB+USB+3.0).  If you can't get one, let the TA know.**
+
 You will then be asked for a password.  This is the generic "lab computer password".  It should have been mentioned in class or via email.  The process of downloading the ISO will take a very long time, even over Case's network.  
 
 #### Important
