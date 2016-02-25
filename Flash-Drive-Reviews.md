@@ -1,6 +1,6 @@
 Here's a list of all of the flash drives that have been recommended for use.
 
-Super fast: 
+Super fast (SanDisk, however, can be unreliable)
 http://www.amazon.com/SanDisk-Extreme-Flash-Drive-SDCZ80-064G-G46/dp/B00DZPUOUI
 
 Good form factor & fast: 
