@@ -21,3 +21,15 @@
 ### E-stop and safe control
  - One person will have the E-stop remote at all times while using Jinx.  Return the remote to its proper storage place when finished with operation.
  - The chassis e-stop must also be disengaged before running any driving code.
+
+### SSH-ing into Jinx
+ - To access direct files on Jinx and start base code remotely, you will need to SSH into Jinx's computer.
+ - To do this, make sure that Jinx's power and computer are fully on.  This means turning on the main power (with the charger unplugged), and then turning on the computer and waiting a few minutes for the boot sequence to complete.
+ - Once the computer has finished turning on and is connected to the network, a new WiFi SSID will be broadcast called "Jinx".
+ - Use atlas5 (It uses a WiFi connection) to connect to Jinx's broadcasted network.
+ - Try pinging Jinx by running `ping 192.168.0.200`.  If the output of the command is showing bytes received from Jinx's network card, a connection may be successfully established.
+ - Connect via SSH to Jinx's computer by running `ssh -X user@192.168.0.200`.
+ - You should now have command line access to Jinx.  To open up a new terminal window, you can use `xterm &`.
+
+### Cloning and compiling your code on Jinx
+ - Running your own code on Jinx will likely be a crucial step in 
