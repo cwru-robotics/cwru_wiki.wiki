@@ -1,4 +1,4 @@
-## Jinx Setup Instructions
+## Jinx Useful Information
 
 ### Important reminders
  - Do not have the charger connected while Jinx is powered on.
