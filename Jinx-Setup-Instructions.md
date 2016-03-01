@@ -31,5 +31,14 @@
  - Connect via SSH to Jinx's computer by running `ssh -X user@192.168.0.200`.
  - You should now have command line access to Jinx.  To open up a new terminal window, you can use `xterm &`.
 
-### Cloning and compiling your code on Jinx
- - Running your own code on Jinx will likely be a crucial step in 
+### Running code on Jinx
+ - You will need to obtain Jinx's IP address for this step.
+ - Turn on Jinx using the safe procedure described above with the monitor / keyboard hooked up.
+ - Once you log in, open up a new terminal (`ctrl+alt+t`).  Jinx's IP should be displayed immediately.
+ - At this point, you should also start cwru_base on Jinx. `roslaunch cwru_base start_base.launch`
+ - Once you have the IP, you can disconnect all peripherals from Jinx.
+ - (Hopefully we'll have an easier step for getting the IP in the future :smile: )
+ - From the Atlas workstation set up for use with Jinx (atlas5), open a new terminal and do `jinx_master`.
+ - Type in jinx's IP and press return
+ - You now have Jinx set as a remote ROS master **for the terminal you ran this command from**
+ - You can now run code / rviz, etc from that terminal and it will be as if you are running it on Jinx (since you have access to all of Jinx's topics)
