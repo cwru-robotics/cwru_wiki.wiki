@@ -10,6 +10,7 @@ Welcome to our lab's wiki.  Here, you can find a variety of useful guides, tutor
 * [Coding Style](https://github.com/cwru-robotics/cwru_wiki/wiki/Coding-Style)
 * [Useful Quaternion Reference](http://www.ogre3d.org/tikiwiki/Quaternion+and+Rotation+Primer#Quaternion_Rotations)
 * [Useful Odometry Reference](http://rossum.sourceforge.net/papers/CalculationsForRobotics/CompendiumForKinematics.htm)
+
 ##### General Links
 * [ROS.org](http://www.ros.org)
 * [ROS Answers](http://answers.ros.org/questions/) (Search before asking a question!)
