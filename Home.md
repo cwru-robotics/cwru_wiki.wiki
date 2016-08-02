@@ -5,6 +5,7 @@ Welcome to our lab's wiki.  Here, you can find a variety of useful guides, tutor
 #### Useful Links
 
 * [Github Basics](https://github.com/cwru-robotics/cwru_wiki/wiki/Github-Basics)
+* [Github Workflow](https://github.com/cwru-robotics/cwru_wiki/wiki/Github-Workflow)
 * [Installing ROS Indigo](http://wiki.ros.org/indigo/Installation/Ubuntu)
 * [Creating up a ROS Workspace](https://github.com/cwru-robotics/cwru_wiki/wiki/Creating-a-ROS-Workspace)
 * [Coding Style](https://github.com/cwru-robotics/cwru_wiki/wiki/Coding-Style)
