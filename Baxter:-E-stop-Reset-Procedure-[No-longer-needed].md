@@ -1,4 +1,4 @@
-### E-stop reset procedure
+### E-stop reset procedure [no longer needed]
 To make Baxter work after the emergency stop has been pressed, you will need to do the following because of a bug introduced in firmware version 1.2.0.
  - Release the e-stop after you have engaged it.
  - Power off the robot.
