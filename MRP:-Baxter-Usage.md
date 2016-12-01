@@ -8,6 +8,11 @@
 7. To make sure everything is correctly set up, try typing `rostopic list`.  If you see topics, you're halfway there.  Next, type `rostopic echo /robot/joint_states`.  If a whole load of information pops up, you should be good to go.
 8. Make sure to run baxter_master in each terminal you use to run anything related to Baxter.
 
+## Running a playfile
+ - "learning ros"
+ - `roslaunch baxter_launch_files baxter_playfile_nodes.launch`
+ - E.g.: `rosrun baxter_playfile_nodes baxter_playback baxter_r_arm_traj.jsp` (to move just the right arm). Or, `rosrun baxter_playfile_nodes baxter_playback baxter_r_arm_traj.jsp baxter_l_arm_traj.jsp` to move both arms.
+
 ## Special Notice on Safety
 1. Please always have one of your group members on 'e-stop duty'.
 2. Make sure that the arm's workspace is clear of any obstacles.
